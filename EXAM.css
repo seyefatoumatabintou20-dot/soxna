@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(37, 130, 130);
+}
+.content-left{
+    padding-right: 0%;
+    margin-right: 0%;
+    background-color: black;
+}
+form{
+    align-items: center;
+    background-color: blacks;
+    width: 700px;
+
+}
+.cadres{
+    padding: 10px;
+    flex-direction: column;
+    box-shadow: gainsboro 0 10px 15px;
+    width: 70%;
+    margin: 18%;
+    display: flex;
+}
+.imageyi{
+    border-radius: 15px;
+     font-weight: bold;
+    width: 10%;
+     font-size: larger; 
+     background-attachment: fixed;
+     background-color: black;
+ }
+ 
